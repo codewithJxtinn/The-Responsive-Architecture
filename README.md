@@ -24,5 +24,3 @@ Responsive Architecture Website built using full stack development concepts. It 
   • Visual Studio Code (VS Code) – The code editor used to write and manage the project files.
   • npm (Node Package Manager) – Used to install and manage the project's dependencies.
   
-  node_modules/
-.env
